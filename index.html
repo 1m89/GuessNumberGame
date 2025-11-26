@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>猜数字小游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>猜数字游戏 🎮</h1>
+        <p class="tips">我随机生成了1-100的数字，快来猜猜看！</p>
+        <input type="number" id="numInput" placeholder="输入你猜的数字（1-100）">
+        <button id="guessBtn">提交答案</button>
+        <button id="resetBtn">重新开始</button>
+        <div class="result" id="result"></div>
+        <div class="count" id="count">猜的次数：0</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
